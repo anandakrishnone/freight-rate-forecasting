@@ -1,0 +1,189 @@
+{
+  "model_choice": "hybrid",
+  "train_rows_raw": 48000,
+  "train_rows_clean": 47323,
+  "train_outliers_removed": 677,
+  "hybrid_weights": {
+    "w_cat": 1.0,
+    "w_hgbr": 0.0
+  },
+  "resid_std_log": 0.01507,
+  "val_predictions": {
+    "count": 12000,
+    "min": 201.51,
+    "p25": 1307.5575000000001,
+    "median": 2090.655,
+    "mean": 2413.552205,
+    "p75": 3421.73,
+    "max": 7137.77,
+    "unseen_city_rows": 1447,
+    "seen_city_mean_rpm": 2.239627992491265,
+    "unseen_city_mean_rpm": 2.2444476995353626
+  },
+  "december_chart": {
+    "min_rate": 843.36,
+    "max_rate": 889.41,
+    "dec01_rate": 843.36,
+    "dec31_rate": 889.41,
+    "pct_change_dec01_to_dec31": 5.46,
+    "obs_vs_fourier_mi_max_abs_diff_usd": 5.79,
+    "obs_vs_fourier_mi_corr": 0.99039,
+    "daily_obs_mi": [
+      {
+        "date": "2025-12-01",
+        "obs_mi_pred": 843.36,
+        "fourier_mi_pred": 849.15
+      },
+      {
+        "date": "2025-12-02",
+        "obs_mi_pred": 851.99,
+        "fourier_mi_pred": 856.44
+      },
+      {
+        "date": "2025-12-03",
+        "obs_mi_pred": 859.86,
+        "fourier_mi_pred": 864.81
+      },
+      {
+        "date": "2025-12-04",
+        "obs_mi_pred": 863.35,
+        "fourier_mi_pred": 868.29
+      },
+      {
+        "date": "2025-12-05",
+        "obs_mi_pred": 859.62,
+        "fourier_mi_pred": 864.53
+      },
+      {
+        "date": "2025-12-06",
+        "obs_mi_pred": 852.14,
+        "fourier_mi_pred": 857.06
+      },
+      {
+        "date": "2025-12-07",
+        "obs_mi_pred": 847.07,
+        "fourier_mi_pred": 852.4
+      },
+      {
+        "date": "2025-12-08",
+        "obs_mi_pred": 848.76,
+        "fourier_mi_pred": 853.79
+      },
+      {
+        "date": "2025-12-09",
+        "obs_mi_pred": 856.96,
+        "fourier_mi_pred": 861.1
+      },
+      {
+        "date": "2025-12-10",
+        "obs_mi_pred": 865.36,
+        "fourier_mi_pred": 869.61
+      },
+      {
+        "date": "2025-12-11",
+        "obs_mi_pred": 868.74,
+        "fourier_mi_pred": 873.19
+      },
+      {
+        "date": "2025-12-12",
+        "obs_mi_pred": 865.59,
+        "fourier_mi_pred": 869.45
+      },
+      {
+        "date": "2025-12-13",
+        "obs_mi_pred": 858.23,
+        "fourier_mi_pred": 861.87
+      },
+      {
+        "date": "2025-12-14",
+        "obs_mi_pred": 853.18,
+        "fourier_mi_pred": 857.13
+      },
+      {
+        "date": "2025-12-15",
+        "obs_mi_pred": 855.09,
+        "fourier_mi_pred": 858.56
+      },
+      {
+        "date": "2025-12-16",
+        "obs_mi_pred": 863.17,
+        "fourier_mi_pred": 866.08
+      },
+      {
+        "date": "2025-12-17",
+        "obs_mi_pred": 871.11,
+        "fourier_mi_pred": 874.76
+      },
+      {
+        "date": "2025-12-18",
+        "obs_mi_pred": 875.34,
+        "fourier_mi_pred": 878.4
+      },
+      {
+        "date": "2025-12-19",
+        "obs_mi_pred": 872.33,
+        "fourier_mi_pred": 874.74
+      },
+      {
+        "date": "2025-12-20",
+        "obs_mi_pred": 864.77,
+        "fourier_mi_pred": 867.28
+      },
+      {
+        "date": "2025-12-21",
+        "obs_mi_pred": 859.74,
+        "fourier_mi_pred": 862.44
+      },
+      {
+        "date": "2025-12-22",
+        "obs_mi_pred": 863.33,
+        "fourier_mi_pred": 863.93
+      },
+      {
+        "date": "2025-12-23",
+        "obs_mi_pred": 870.04,
+        "fourier_mi_pred": 871.62
+      },
+      {
+        "date": "2025-12-24",
+        "obs_mi_pred": 879.38,
+        "fourier_mi_pred": 880.54
+      },
+      {
+        "date": "2025-12-25",
+        "obs_mi_pred": 883.46,
+        "fourier_mi_pred": 884.34
+      },
+      {
+        "date": "2025-12-26",
+        "obs_mi_pred": 880.3,
+        "fourier_mi_pred": 880.87
+      },
+      {
+        "date": "2025-12-27",
+        "obs_mi_pred": 873.78,
+        "fourier_mi_pred": 873.63
+      },
+      {
+        "date": "2025-12-28",
+        "obs_mi_pred": 869.8,
+        "fourier_mi_pred": 868.96
+      },
+      {
+        "date": "2025-12-29",
+        "obs_mi_pred": 871.85,
+        "fourier_mi_pred": 870.82
+      },
+      {
+        "date": "2025-12-30",
+        "obs_mi_pred": 879.98,
+        "fourier_mi_pred": 878.92
+      },
+      {
+        "date": "2025-12-31",
+        "obs_mi_pred": 889.41,
+        "fourier_mi_pred": 888.06
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.0,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+catboost>=1.2,<2
+reportlab>=4.0,<6
+pytest>=8.0,<10

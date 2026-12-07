@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+data/december_chart_inputs_template.csv
+freight-rate-ml-assessment-1-.pdf
+starter_readme.md
